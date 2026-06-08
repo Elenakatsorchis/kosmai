@@ -1,0 +1,13 @@
+qa/
+.vercel/
+kosmai-vercel-ready/
+*.zip
+*.log
+README.md
+DEPLOY_VERCEL.md
+SEO_REPORT.md
+PHASE1_REPORT.md
+KOSMAI_V2_RELATORIO_FINAL.md
+preview-server.cjs
+.DS_Store
+Thumbs.db

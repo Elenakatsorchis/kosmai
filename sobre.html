@@ -1,0 +1,103 @@
+﻿# Publicação KOSMAI V2 via GitHub e Vercel
+
+Este projeto está pronto para publicação como site estático na Vercel.
+
+A versão atual deve atualizar o site já publicado em:
+
+`https://www.kosmai.com.br/`
+
+## O que subir para o GitHub
+
+Suba estes itens do projeto:
+
+- `index.html`
+- `sobre.html`
+- `src/`
+- `public/`
+- `robots.txt`
+- `sitemap.xml`
+- `vercel.json`
+- `.vercelignore`
+- `README.md`
+- `DEPLOY_VERCEL.md`
+
+Não é necessário subir:
+
+- `qa/`
+- arquivos `.zip`
+- pacotes antigos
+- relatórios intermediários
+- `preview-server.cjs`
+
+Esses arquivos já estão listados em `.vercelignore` para não entrarem no deploy.
+
+## Configuração esperada na Vercel
+
+Como a primeira versão já está publicada, mantenha o mesmo projeto da Vercel.
+
+Configuração esperada:
+
+- Framework Preset: `Other`
+- Build Command: vazio
+- Output Directory: `.`
+- Install Command: vazio
+- Domínio: `www.kosmai.com.br`
+
+Não é necessário reconfigurar o domínio se ele já estiver apontando corretamente para o projeto.
+
+## Como publicar a versão 2
+
+1. Faça commit dos arquivos finais no GitHub.
+2. Envie o commit para a branch conectada à Vercel.
+3. A Vercel deve iniciar um novo deploy automaticamente.
+4. Aguarde o status `Ready` no painel da Vercel.
+5. Abra `https://www.kosmai.com.br/?v=20260606-v2-ready`.
+6. Confirme se a Home mostra a ordem: Introdução, Manifesto, Trilhas.
+7. Abra `https://www.kosmai.com.br/sobre` e valide a página Sobre.
+
+## Como verificar arquivos técnicos após publicação
+
+Abra:
+
+- `https://www.kosmai.com.br/robots.txt`
+- `https://www.kosmai.com.br/sitemap.xml`
+
+O `robots.txt` deve apontar para:
+
+`https://www.kosmai.com.br/sitemap.xml`
+
+O `sitemap.xml` deve listar:
+
+- `https://www.kosmai.com.br/`
+- `https://www.kosmai.com.br/sobre`
+
+## Google Search Console
+
+Depois da publicação:
+
+1. Acesse o Google Search Console.
+2. Selecione a propriedade do domínio `kosmai.com.br`.
+3. Vá em `Sitemaps`.
+4. Envie:
+
+`https://www.kosmai.com.br/sitemap.xml`
+
+5. Use a inspeção de URL para testar:
+
+- `https://www.kosmai.com.br/`
+- `https://www.kosmai.com.br/sobre`
+
+## Bing Webmaster Tools
+
+Depois da publicação:
+
+1. Acesse o Bing Webmaster Tools.
+2. Selecione a propriedade do domínio.
+3. Vá em `Sitemaps`.
+4. Envie:
+
+`https://www.kosmai.com.br/sitemap.xml`
+
+## Observação
+
+Não publique esta versão antes da aprovação visual final.
